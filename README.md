@@ -16,4 +16,4 @@ Customer-facing cloud and security engineer. I pair hands-on AWS security, hybri
 
 **Start here:** [break-the-agent](https://github.com/menotafari/break-the-agent), an AI red-team lab with deliberately vulnerable agents, OWASP LLM Top 10 attacks and write-ups from live runs.
 
-[LinkedIn](https://www.linkedin.com/in/menelikr)
+[almansur.dev](https://almansur.dev) · [LinkedIn](https://www.linkedin.com/in/menelikr)
