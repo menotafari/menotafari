@@ -1,6 +1,6 @@
 # Menelik Rowe
 
-**Engineer and founder** · [almansur.dev](https://almansur.dev)
+**Security Solutions Engineer · cloud & AI security** · [almansur.dev](https://almansur.dev)
 
 Customer-facing cloud and security engineer. I pair hands-on AWS security, hybrid networking and DevSecOps with 4+ years of B2B SaaS go-to-market, at or above quota in every quota-carrying role.
 
